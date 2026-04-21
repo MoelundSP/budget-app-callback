@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+  <html>
+  <body>
+    <h2>Authorization complete</h2>
+    <p>Copy this code and paste it into the app:</p>
+    <pre id="code" style="font-size:1.2em;background:#eee;padding:1em"></pre>
+    <script>
+      const code = new URLSearchParams(window.location.search).get('code');
+    document.getElementById('code').textContent = code || 'No code found';
+  </script>
+    </body>
+    </html>
